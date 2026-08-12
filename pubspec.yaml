@@ -1,0 +1,45 @@
+name: student_task_manager_app
+description: A Student Task Manager app built with Flutter and Firebase.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.6
+
+  # Firebase
+  firebase_core: ^2.27.0
+  firebase_auth: ^4.17.4
+  cloud_firestore: ^4.15.5
+  firebase_storage: ^11.6.9
+
+  # State management
+  provider: ^6.1.2
+
+  # Utilities
+  intl: ^0.19.0
+  shared_preferences: ^2.2.2
+  image_picker: ^1.0.7
+
+  # Google Sign-In (social login)
+  google_sign_in: ^6.2.1
+
+  # Bonus features
+  flutter_local_notifications: ^17.2.2   # Task Reminder using Local Notification
+  timezone: ^0.9.4                       # Required by flutter_local_notifications for scheduling
+  lottie: ^3.1.2                         # Lottie Animation
+  connectivity_plus: ^6.0.5              # Offline Cache indicator
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/lottie/
